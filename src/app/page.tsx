@@ -2,18 +2,18 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { FileCode2, History as HistoryIcon, Trash2 } from 'lucide-react';
-import { Header } from '@/components/Header';
-import { CodeEditor } from '@/components/CodeEditor';
-import { LanguageSelector } from '@/components/LanguageSelector';
-import { ActionButtons } from '@/components/ActionButtons';
-import { OutputPanel } from '@/components/OutputPanel';
-import { EmptyState } from '@/components/EmptyState';
-import { LoadingState } from '@/components/LoadingState';
-import { HistorySidebar } from '@/components/HistorySidebar';
-import { Button } from '@/components/ui/button';
-import { ToastProvider, useToast } from '@/components/ui/toast';
-import type { ActionType, HistoryItem, Language } from '@/lib/types';
-import { addHistoryItem, clearHistory, loadHistory } from '@/lib/storage';
+import { Header } from '@/shared/Header';
+import { CodeEditor } from '@/editor/CodeEditor';
+import { LanguageSelector } from '@/editor/LanguageSelector';
+import { ActionButtons } from '@/analysis/ActionButtons';
+import { OutputPanel } from '@/analysis/OutputPanel';
+import { EmptyState } from '@/analysis/EmptyState';
+import { LoadingState } from '@/analysis/LoadingState';
+import { HistorySidebar } from '@/history/HistorySidebar';
+import { Button } from '@/shared/ui/button';
+import { ToastProvider, useToast } from '@/shared/ui/toast';
+import type { ActionType, HistoryItem, Language } from '@/shared/types';
+import { addHistoryItem, clearHistory, loadHistory } from '@/history/storage';
 
 const SAMPLES: Partial<Record<Language, string>> = {
   javascript: `function fibonacci(n) {

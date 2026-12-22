@@ -1,4 +1,4 @@
-import type { ActionType, Language } from './types';
+import type { ActionType, Language } from '../shared/types';
 
 /**
  * System prompt is shared across actions to keep style consistent.

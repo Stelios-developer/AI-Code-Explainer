@@ -7,8 +7,8 @@ import remarkGfm from 'remark-gfm';
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { oneDark } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import { motion } from 'framer-motion';
-import { Button } from './ui/button';
-import { useToast } from './ui/toast';
+import { Button } from '../shared/ui/button';
+import { useToast } from '../shared/ui/toast';
 
 interface OutputPanelProps {
   result: string;

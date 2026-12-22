@@ -1,4 +1,4 @@
-import type { HistoryItem } from './types';
+import type { HistoryItem } from '../shared/types';
 
 const KEY = 'ai-code-explainer:history';
 const MAX_ITEMS = 30;

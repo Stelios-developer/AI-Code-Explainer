@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/shared/utils';
 
 type Variant = 'default' | 'secondary' | 'ghost' | 'outline' | 'gradient' | 'danger';
 type Size = 'sm' | 'md' | 'lg' | 'icon';

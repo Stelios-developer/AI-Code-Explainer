@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { callAI } from '@/lib/ai';
-import type { AnalyzeRequest } from '@/lib/types';
+import { callAI } from '@/analysis/ai';
+import type { AnalyzeRequest } from '@/shared/types';
 
 // Use Node runtime so we can read env vars and use fetch with longer timeouts.
 export const runtime = 'nodejs';

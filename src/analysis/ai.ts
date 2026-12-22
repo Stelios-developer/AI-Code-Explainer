@@ -1,5 +1,5 @@
 import { buildPrompt } from './prompts';
-import type { ActionType, Language } from './types';
+import type { ActionType, Language } from '../shared/types';
 
 const OPENAI_URL = 'https://api.openai.com/v1/chat/completions';
 const ANTHROPIC_URL = 'https://api.anthropic.com/v1/messages';

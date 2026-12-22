@@ -18,7 +18,7 @@
 
 <br/>
 
-![AI Code Explainer Dashboard Preview](screenshots/dashboard.png)
+![AI Code Explainer Dashboard Preview](docs/screenshots/dashboard.png)
 
 </div>
 
@@ -171,37 +171,36 @@ npm start
 ```
 ai-code-explainer/
 │
-├── app/                          # Next.js App Router
-│   ├── api/
-│   │   └── analyze/
-│   │       └── route.ts          # POST /api/analyze — validates + calls AI
-│   ├── globals.css               # Tailwind + glassmorphism + markdown styles
-│   ├── layout.tsx                # Root layout, metadata, fonts
-│   └── page.tsx                  # Main workspace (editor + actions + output)
+├── src/
+│   ├── app/                      # Next.js App Router
+│   │   ├── api/analyze/route.ts  # POST /api/analyze — validates + calls AI
+│   │   ├── globals.css           # Tailwind + glassmorphism + markdown styles
+│   │   ├── layout.tsx            # Root layout, metadata, fonts
+│   │   └── page.tsx              # Main workspace (editor + actions + output)
+│   │
+│   ├── editor/                   # Code input
+│   │   ├── CodeEditor.tsx        # Monaco wrapper (no SSR)
+│   │   └── LanguageSelector.tsx  # Language dropdown
+│   │
+│   ├── analysis/                 # AI actions and their results
+│   │   ├── ActionButtons.tsx     # 7 AI action cards
+│   │   ├── OutputPanel.tsx       # Markdown renderer + copy buttons
+│   │   ├── EmptyState.tsx        # Output panel placeholder
+│   │   ├── LoadingState.tsx      # Animated spinner
+│   │   ├── ai.ts                 # callAI() — Anthropic + OpenAI + mock
+│   │   └── prompts.ts            # System + per-action user prompts
+│   │
+│   ├── history/                  # Previous analyses
+│   │   ├── HistorySidebar.tsx    # Slide-out localStorage history
+│   │   └── storage.ts            # localStorage history helpers
+│   │
+│   └── shared/                   # Used by every feature
+│       ├── ui/                   # Button, select and toast
+│       ├── Header.tsx            # Logo + new-analysis button
+│       ├── types.ts              # Shared types (Language, ActionType, …)
+│       └── utils.ts              # cn(), formatDate()
 │
-├── components/                   # React components
-│   ├── ui/
-│   │   ├── button.tsx            # Reusable button (6 variants)
-│   │   ├── select.tsx            # Custom dropdown
-│   │   └── toast.tsx             # Toast provider + useToast()
-│   ├── ActionButtons.tsx         # 7 AI action cards
-│   ├── CodeEditor.tsx            # Monaco wrapper (no SSR)
-│   ├── EmptyState.tsx            # Output panel placeholder
-│   ├── Header.tsx                # Logo + new-analysis button
-│   ├── HistorySidebar.tsx        # Slide-out localStorage history
-│   ├── LanguageSelector.tsx      # Language dropdown
-│   ├── LoadingState.tsx          # Animated spinner
-│   └── OutputPanel.tsx           # Markdown renderer + copy buttons
-│
-├── lib/                          # Pure logic, no React
-│   ├── ai.ts                     # callAI() — Anthropic + OpenAI + mock
-│   ├── prompts.ts                # System + per-action user prompts
-│   ├── storage.ts                # localStorage history helpers
-│   ├── types.ts                  # Shared types (Language, ActionType, …)
-│   └── utils.ts                  # cn(), formatDate()
-│
-├── screenshots/
-│   └── dashboard.png             # README preview
+├── docs/screenshots/             # README preview
 │
 ├── .env.example                  # Template for .env.local
 ├── .gitignore
@@ -249,7 +248,7 @@ ai-code-explainer/
 { "error": "Missing code in request body" }
 ```
 
-The API key never reaches the client — all calls happen server-side via `lib/ai.ts`.
+The API key never reaches the client — all calls happen server-side via `src/analysis/ai.ts`.
 
 ---
 

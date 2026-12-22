@@ -2,9 +2,9 @@
 
 import { Clock, History as HistoryIcon, Trash2, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
-import type { ActionType, HistoryItem } from '@/lib/types';
-import { formatDate } from '@/lib/utils';
-import { Button } from './ui/button';
+import type { ActionType, HistoryItem } from '@/shared/types';
+import { formatDate } from '@/shared/utils';
+import { Button } from '../shared/ui/button';
 
 interface HistorySidebarProps {
   items: HistoryItem[];

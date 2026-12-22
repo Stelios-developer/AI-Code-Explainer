@@ -9,8 +9,8 @@ import {
   FileText,
   GraduationCap,
 } from 'lucide-react';
-import type { ActionType } from '@/lib/types';
-import { cn } from '@/lib/utils';
+import type { ActionType } from '@/shared/types';
+import { cn } from '@/shared/utils';
 
 interface ActionButtonsProps {
   selected: ActionType | null;
