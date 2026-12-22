@@ -1,8 +1,8 @@
 'use client';
 
 import { Code2 } from 'lucide-react';
-import { Select } from './ui/select';
-import type { Language } from '@/lib/types';
+import { Select } from '../shared/ui/select';
+import type { Language } from '@/shared/types';
 
 interface LanguageSelectorProps {
   value: Language;

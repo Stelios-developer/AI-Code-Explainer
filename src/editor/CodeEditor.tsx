@@ -1,7 +1,7 @@
 'use client';
 
 import dynamic from 'next/dynamic';
-import type { Language } from '@/lib/types';
+import type { Language } from '@/shared/types';
 
 // Monaco needs the browser, so dynamically import it without SSR.
 const MonacoEditor = dynamic(() => import('@monaco-editor/react'), {
