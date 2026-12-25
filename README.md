@@ -9,7 +9,7 @@
 > Paste any snippet. Get a senior engineer's review, in seconds.
 
 [![MIT License](https://img.shields.io/badge/License-MIT-8b5cf6?style=flat-square)](LICENSE)
-[![Next.js](https://img.shields.io/badge/Framework-Next.js_14-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Next.js](https://img.shields.io/badge/Framework-Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Styling-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Anthropic](https://img.shields.io/badge/AI-Claude_%7C_OpenAI-d97757?style=flat-square&logo=anthropic&logoColor=white)](https://www.anthropic.com/)
@@ -28,7 +28,7 @@
 
 **AI Code Explainer** is a full-stack web app that turns any snippet of code into a clear, structured explanation written by an AI senior engineer. Paste your code, pick a language, choose what you want — *Explain*, *Find Bugs*, *Refactor*, *Document*, or *Explain Like I'm a Beginner* — and get a beautifully formatted Markdown response in seconds.
 
-Built with **Next.js 14**, **TypeScript**, **Tailwind CSS**, and **Monaco Editor**, it talks to **Anthropic's Claude** or **OpenAI** out of the box, with a built-in mock fallback so the app runs even without an API key.
+Built with **Next.js 16**, **TypeScript**, **Tailwind CSS**, and **Monaco Editor**, it talks to **Anthropic's Claude** or **OpenAI** out of the box, with a built-in mock fallback so the app runs even without an API key.
 
 Whether you're learning a new language, reviewing a teammate's PR, or trying to understand a 200-line legacy function — **AI Code Explainer** gives you instant, structured insight.
 
@@ -89,7 +89,7 @@ API keys live only in `process.env` on the server — never bundled into the cli
 
 | Layer | Technology | Purpose |
 |---|---|---|
-| **Framework** | Next.js 14 (App Router) | Full-stack React with API routes |
+| **Framework** | Next.js 16 (App Router) | Full-stack React with API routes |
 | **Language** | TypeScript | End-to-end type safety |
 | **Styling** | Tailwind CSS | Utility-first dark theme + glassmorphism |
 | **Editor** | Monaco Editor | VS Code–quality code input |
@@ -106,7 +106,7 @@ API keys live only in `process.env` on the server — never bundled into the cli
 
 Before getting started, make sure you have:
 
-- [Node.js](https://nodejs.org/) v18+
+- [Node.js](https://nodejs.org/) v20.9+
 - [npm](https://www.npmjs.com/) v9+
 - An [Anthropic API key](https://console.anthropic.com/settings/keys) **or** [OpenAI API key](https://platform.openai.com/api-keys) *(optional — the app runs in mock mode without one)*
 
@@ -204,6 +204,7 @@ ai-code-explainer/
 │
 ├── .env.example                  # Template for .env.local
 ├── .gitignore
+├── eslint.config.mjs
 ├── next.config.mjs
 ├── package.json
 ├── postcss.config.js
